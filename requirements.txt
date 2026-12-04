@@ -1,0 +1,10 @@
+# Ücretsiz yapay zekâ görsel üretimi (sosyal-medya/araclar/gorsel_uret.py)
+requests
+pillow
+gradio_client
+# Yerel (CPU) yedek kanal — SD-Turbo
+torch
+diffusers
+transformers
+accelerate
+safetensors

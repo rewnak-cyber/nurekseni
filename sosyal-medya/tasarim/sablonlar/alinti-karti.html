@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="boyut" content="1080x1350">
+<!-- Örnek şablon: alıntı / ipucu kartı (Instagram portre 4:5).
+     Marka renkleri ve fontu :root içinde; grafik-tasarimci marka-profili.md'ye göre günceller.
+     Alanlar: {{etiket}} {{baslik}} {{alt}} {{marka}} {{cta}} -->
+<style>
+:root{--ana:#1d3557;--vurgu:#e63946;--zemin:#f1faee;--metin:#1d3557;--font:'Inter',sans-serif;--baslik-font:'Inter Display','Inter',sans-serif}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--zemin);font-family:var(--font);color:var(--metin);
+  display:flex;flex-direction:column;justify-content:space-between;padding:110px 96px}
+.etiket{font-weight:700;font-size:30px;letter-spacing:.12em;text-transform:uppercase;color:var(--vurgu)}
+.cizgi{width:120px;height:12px;background:var(--vurgu);border-radius:6px;margin-bottom:48px}
+.baslik{font-family:var(--baslik-font);font-weight:800;font-size:92px;line-height:1.05;max-height:600px;overflow:hidden;margin-bottom:40px}
+.alt{font-size:40px;line-height:1.4;opacity:.85;max-height:230px;overflow:hidden}
+.alt-bant{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:600}
+</style></head><body>
+<div class="etiket">{{etiket}}</div>
+<div>
+  <div class="cizgi"></div>
+  <div class="baslik" data-metin="baslik">{{baslik}}</div>
+  <div class="alt" data-metin="alt">{{alt}}</div>
+</div>
+<div class="alt-bant"><span>{{marka}}</span><span>{{cta}}</span></div>
+</body></html>
