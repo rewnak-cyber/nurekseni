@@ -1,0 +1,18 @@
+{
+  "istem": "University classroom, a pretty feminine 20-year-old Turkish girl with very fair porcelain skin, soft round face with full cheeks, big dark-brown eyes, long wavy dark-brown hair, pink knit sweater, standing up from her desk with an angry, irritated expression, raising her voice, pointing her hand, other students turning to look at her in shock, realistic cinematic film still, natural skin texture, soft natural light, 35mm film grain, shallow depth of field",
+  "negatif": "visible hair under hijab, bangs, hairline showing, hair strands, heavy makeup, text, watermark",
+  "kanal": "hf-flux",
+  "seed": 1347283710,
+  "uretim_boyutu": [
+    768,
+    1376
+  ],
+  "teslim_boyutu": [
+    1080,
+    1920
+  ],
+  "sure_sn": 7.1,
+  "yapay_zeka_uretimi": true,
+  "filigran": false,
+  "denenen_kanallar": {}
+}
