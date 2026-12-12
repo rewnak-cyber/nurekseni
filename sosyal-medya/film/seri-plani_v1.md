@@ -74,8 +74,8 @@
 3. 1. bölümün tek bir test çekimi (~80 kredi), ardından bölümün tamamı.
 4. Her bölüm: çekim listesi, üretim, kurgu, seslendirme, altyazı, kalite kontrol, yayın paketi (16:9 + 9:16 kesit).
 
-## Karar: ~20 $'lık aylık plan (kullanıcı, 12 Aralık 2026)
-Gerçek aylık kredi hesap bağlanınca `query_membership_and_credits` ile okunacak ve bölüm bütçesi ona göre ayarlanacak. Aşağıdaki hesap **3.000 kredi/ay** varsayımıyla.
+## Karar: Pro paketi, 25,99 $/ay, 3.000 kredi (kullanıcı, 12 Aralık 2026)
+Gerçek aylık kredi hesap bağlanınca `query_membership_and_credits` ile okunacak ve bölüm bütçesi ona göre ayarlanacak. Aşağıdaki hesap **3.000 kredi/ay** ile (25,99 $ Pro paketi).
 
 **Bölüm başına bütçe:** 3.000 ÷ 4,3 bölüm ≈ **700 kredi**.
 - 720p, ~6 kredi/sn: ~115 sn ham video, %15 tekrar payı ile **~100 sn yeni yapay zekâ videosu**.
