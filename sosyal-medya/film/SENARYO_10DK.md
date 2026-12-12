@@ -1,4 +1,5 @@
 # ZAMANIN ÖRTÜSÜ — 10 dakikalık örnek film (v2: dramatik sürüm)
+> **Güncel ana senaryo: `SENARYO_v3.md`** (kullanıcının 12.12.2026 olay sırası). Bu dosya karakter kitabı ve başörtüsü kuralları için geçerlidir.
 Format: yatay 16:9 · Dil: Türkçe diyalog + Türkçe altyazı · Araç: Kling AI (Omni-Ref + karakter öğeleri)
 Toplam: ~11:35 · 15 sahne · ~53 çekim (daha uzun çekimler, daha çok sessizlik)
 
