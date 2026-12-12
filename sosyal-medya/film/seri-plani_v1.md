@@ -90,3 +90,18 @@ Gerçek aylık kredi hesap bağlanınca `query_membership_and_credits` ile okuna
 
 **Plan Standard (660 kredi) çıkarsa:** Ayda ~1 bölüm. Ya bölümler 60–90 sn'ye iner ya da yayın aylık olur.
 **Kling'de daha ucuz model varsa** (ör. Turbo/standart mod, hesapta `who_am_i` ile görülecek), çoğu sahne onunla, kilit sahneler 3.0 ile üretilir.
+
+## Deneme ayı: Standard paket (~660 kredi)
+Amaç: Kling'in bu hikâyeye yetip yetmediğini az krediyle görmek. Kredi değerleri tahmini; hesap bağlanınca gerçek fiyatlar okunup gerekirse sıra kısaltılır. Her adımdan önce kullanıcı onayı alınır.
+
+| Sıra | İş | Kredi (tahmini) |
+|---|---|---|
+| 1 | Karakter portreleri: Meyra, Selma (bugün ve 2002), Zeynep, Kaan, Tarık, Kemal (2002). Karakter başına ~3 deneme | ~40–80 |
+| 2 | Test A: Kantin, Tarık'ın araya girdiği an (3. sahnenin kilidi), 10 sn, 720p | ~60 |
+| 3 | Test B: Aynı istem 1080p, 5 sn (kalite farkını görmek için) | ~40 |
+| 4 | Test C: Roma avlusu, stola içinde Meyra'nın uyanışı (tarihî kostüm ve yüz tutarlılığı), 10 sn, 720p | ~60 |
+| 5 | Test D: 2002 miting kalabalığı, el ele zincir (kalabalık sahnesi), 10 sn, 720p | ~60 |
+| | **Testler toplamı** | **~260–300** |
+| 6 | Kalan ~350 kredi: 1. bölüm "Bıktık"tan 60 sn'lik bir ön gösterim (fragman) | ~350 |
+
+Karar noktası: Testler beğenilirse bir sonraki ay Pro'ya (3.000 kredi) geçilip haftalık yayına başlanır. Beğenilmezse kalan kredi harcanmadan başka bir araç (Canva AI video, vidIQ / Veo) denenir.
