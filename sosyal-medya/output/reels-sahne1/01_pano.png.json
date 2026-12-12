@@ -1,0 +1,18 @@
+{
+  "istem": "University corridor in Turkey, a stylish 20-year-old Turkish university girl with a slim oval face, high cheekbones, green-hazel eyes, a small beauty mark near her lip, wearing a modern Turkish hijab: a brown satin-silk square scarf pinned neatly under the chin, the scarf fully covers her forehead hairline, temples, ears and neck, absolutely no hair visible, plaid tweed blazer over a cream blouse, thin gold pendant necklace, standing in front of a notice board, reading a printed list of names with her finger, her face slowly falling in disappointment, other students blurred in background, realistic cinematic film still, natural skin texture, soft natural light, 35mm film grain, shallow depth of field",
+  "negatif": "visible hair under hijab, bangs, hairline showing, hair strands, heavy makeup, fashion model, text, watermark",
+  "kanal": "hf-flux",
+  "seed": 691465235,
+  "uretim_boyutu": [
+    768,
+    1376
+  ],
+  "teslim_boyutu": [
+    1080,
+    1920
+  ],
+  "sure_sn": 11.0,
+  "yapay_zeka_uretimi": true,
+  "filigran": false,
+  "denenen_kanallar": {}
+}
