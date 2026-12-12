@@ -1,0 +1,18 @@
+{
+  "istem": "A university classroom door slowly closing, seen from inside the silent classroom, an empty desk with a forgotten pen and notebook in the foreground, students sitting still in soft focus, melancholic, realistic cinematic film still, soft natural light, 35mm film grain, shallow depth of field",
+  "negatif": "text, watermark",
+  "kanal": "horde",
+  "seed": 95797673,
+  "uretim_boyutu": [
+    576,
+    1024
+  ],
+  "teslim_boyutu": [
+    1080,
+    1920
+  ],
+  "sure_sn": 80.9,
+  "yapay_zeka_uretimi": true,
+  "filigran": false,
+  "denenen_kanallar": {}
+}
