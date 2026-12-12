@@ -15,10 +15,10 @@
 | ANNE-02 | Annesi 2002'de, 20 | same woman at 20, uncovered shoulder-length hair, denim jacket |
 | ZEYNEP | Başörtülü arkadaş, 20 | Turkish woman, 20, navy headscarf, calm face, round glasses |
 | TARIK | Dindar, karizmatik, 22 | Turkish man, 22, short dark beard, deep calm eyes, tall, simple dark shirt, reserved posture |
-| KEMAL-02 | Tarık'in babası, 2002'de 23 | looks almost identical to TARIK, clean-shaven, plain grey 2000s coat |
-| KEMAL-26 | Tarık'in babası bugün, 47 | same man at 47, greying beard |
+| KEMAL-02 | Tarık'ın babası, 2002'de 23 | looks almost identical to TARIK, clean-shaven, plain grey 2000s coat |
+| KEMAL-26 | Tarık'ın babası bugün, 47 | same man at 47, greying beard |
 
-**Tarık'in yüzü:** Her tarihî durakta, o çağın kıyafetiyle, mücadele eden kadını destekleyen hakperest bir yan karakter olarak aynı yüz görünür (Meyra'nın da yüzü her durakta aynı). 2002'de bu yüz Tarık'in babası Kemal'dir. Bu, finaldeki ikinci döngüyü kurar.
+**Tarık'ın yüzü:** Her tarihî durakta, o çağın kıyafetiyle, mücadele eden kadını destekleyen hakperest bir yan karakter olarak aynı yüz görünür (Meyra'nın da yüzü her durakta aynı). 2002'de bu yüz Tarık'ın babası Kemal'dir. Bu, finaldeki ikinci döngüyü kurar.
 
 **Aşk hattının dili:** Dokunma yok, el ele yok, yakın temas yok. Bakışın kaçırılması, mesafeli bir koruma, kısa ve ağır cümleler. Romantizm sessizlikte.
 
@@ -110,12 +110,12 @@ Tarih notu: 2010'da üniversitelerde yasak fiilen kalktı, 2013'te kamuda, 2016�
 | 59 | 9:40 | Tarık birkaç adım mesafede, başı hafif eğik | Tarık: "Babam, sizin eve gelmek için izin istiyor." |
 | 60 | 9:50 | Akşam, kapı zili. Meyra kapıyı açıyor: Tarık ve babası KEMAL-26. Meyra Kemal'i tanıyor; arkada annesi şaşkın. Başlık: ZAMANIN ÖRTÜSÜ | Müzik finali |
 
-**İkinci döngü:** 2002'de kızları koruyan Kemal, Tarık'in babası. Meyra'nın her durakta gördüğü yüz, bugün kapısına "işi ciddiye bindirmeye" gelen ailedir.
+**İkinci döngü:** 2002'de kızları koruyan Kemal, Tarık'ın babası. Meyra'nın her durakta gördüğü yüz, bugün kapısına "işi ciddiye bindirmeye" gelen ailedir.
 
 ## Tahmini maliyet (Kling 3.0, 1080p, sessiz)
 | Kalem | Hesap | Kredi |
 |---|---|---|
-| Karakter referansları (7 karakter + Tarık'in 4 dönem kostümü, ~4 deneme) | ~45 görsel | ~200–400 |
+| Karakter referansları (7 karakter + Tarık'ın 4 dönem kostümü, ~4 deneme) | ~45 görsel | ~200–400 |
 | 60 çekim × 10 sn | 600 sn × 8 kredi/sn | ~4.800 |
 | Yeniden çekim payı (%50) | 300 sn | ~2.400 |
 | **Toplam** | | **~7.400–7.600 kredi (~60–80 $)** |
@@ -126,5 +126,5 @@ Fiyatlar kaynaklara göre değişiyor; kesin rakam Kling sitesinden doğrulanaca
 1. Kullanıcı bu sürümü onaylar (isimler, Tarık–Kemal bağı).
 2. Kullanıcı Kling hesabını bağlar (`/mcp`, kling-ai, kendi hesabıyla).
 3. Karakter referansları üretilip onaylanır.
-4. Test çekimi: #8 kantin, Tarık'in araya girdiği an (10 sn, ~80 kredi).
+4. Test çekimi: #8 kantin, Tarık'ın araya girdiği an (10 sn, ~80 kredi).
 5. Bölüm bölüm üretim ve önizleme, sonra kurgu, ses, altyazı, kalite kontrol.
