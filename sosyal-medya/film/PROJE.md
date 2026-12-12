@@ -16,10 +16,13 @@ Duyguyu izleyiciye geçirecek uzun bir yapay zekâ filmi (nihai hedef 30–60 dk
    - Her yerde kadın olarak ne kadar değersiz görüldüğünü, miras hakkı verilmediğini, hiçe sayıldığını yaşayarak görüyor.
 3. **2002, Türkiye:** Başörtüsü yasakları döneminde üniversitede sınıftan atılıyor, ertesi gün içeri alınmıyor. Babası dindar bir subay olduğu için askeriyeden atılan biriyle tanışıyor. Mitingde annesinin gençliğini görüyor, direnenlerin arasında.
    **Döngü:** Annesine o fikri veren "direnişçi abla" aslında kendisiymiş.
-4. **Final:** "Oradaki mücadeleden sonra hızlı bir şekilde başörtülü kadınların…" — KULLANICIDAN TAMAMLANMASI BEKLENİYOR.
+4. **Final:** Kız kendi zamanına döner; yargıladığı arkadaşıyla anlayışla bakışırlar. Başörtülü öğrencilere hâlâ zorbalık yapan bir profesöre karşı tüm sınıf birlikte arkadaşlarının hakkını savunur.
+5. **Eklenecekler:** Meclis'ten çıkarılan başörtülü milletvekili (1999), el ele tutuşma eylemi (1998), Kur'an'ın ve Peygamberimiz döneminin kadına verdiği haklar.
+
+**Senaryo:** `SENARYO_10DK.md` (15 sahne, ~60 çekim, Kling istemleriyle).
 
 ## Kararlar / açık sorular
-- Araç: **Kling AI** (resmî eklentisi kurulu; ortamda `kling.ai` ağ izni açık). Önce ücretsiz hesapla test, sonra paket alınacak.
+- Araç: **Kling AI**: eklenti bağlandı (OAuth). Ücretsiz üyelik, **kredi 0**: üretim için paket/kredi gerekli. Modeller: Kling 4.0 (30 sn'ye kadar, sesli), Omni-Ref (karakter referansıyla tutarlılık). Ücretsiz üyelikte yalnızca 720p.
 - Yedek araçlar: Canva AI video (bağlı, çalışıyor), vidIQ (Veo 3.1 / Seedance 2; kredi şu an 0).
 - Açık: final, karakter isimleri, format (öneri: yatay 16:9), altyazı.
 - Tarihî sahneler belgelenmiş olgulara dayanmalı (ör. Atina'da kadınların meclis ve miras dışında tutulması, Roma'da vesayet).
