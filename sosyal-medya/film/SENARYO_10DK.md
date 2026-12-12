@@ -10,21 +10,23 @@ Toplam: ~10:30 · 14 sahne · ~48 çekim (daha uzun çekimler, daha çok sessizl
   - **Kendi kızı:** Roma'da Meyra'nın kendi kızı elinden alınıp çöplüğe bırakılır (sahne 6). Medine'de Meyra yine bir kız doğurur; bu sefer kocası kızı sevinçle kucaklar, "diri diri gömülen kız" ayeti okunur (sahne 8).
   - **Prof. Kaya:** Başta Meyra'nın nutkuna gülümseyerek destek verir (sahne 4). Sonda Meyra ona karşı ayağa kalkar (sahne 13).
   - **"Korkma, yanındayım":** Annenin anlattığı cümle (sahne 3). Meyra'nın mitingde söylediği cümle (sahne 11). Annenin sonunda fark etmesi (sahne 12).
-- **Meyra sempatik ve güzel, ama manken gibi değil:** Beyaz tenli, yuvarlak yüzlü (uzun yüz değil), doğal, sıcak, içten bir yüz. İzleyicinin hemen sevdiği, "komşu kızı" güzelliği. Abartılı makyaj ve kusursuz reklam yüzü yok.
+- **Meyra sempatik ve güzel, ama manken gibi değil:** Çok beyaz tenli, feminen, yuvarlak yüzlü (uzun yüz değil), doğal, sıcak, içten bir yüz. İzleyicinin hemen sevdiği, "komşu kızı" güzelliği. Abartılı makyaj ve kusursuz reklam yüzü yok.
 
 ---
 ## KARAKTER KİTABI
 Her çekimde aynı tarifi kullan. Kling'de karakter öğesi (Element) olarak kaydedilecek.
 **Onaylı Meyra yüzü (12.12.2026):** `sosyal-medya/output/film-deneme/meyra/meyra_krea_1.png`. Tüm çekimlerde bu görsel referans olarak verilir.
 
+**Başörtüsü kuralı:** Başörtülü her karakterde (2002'deki Meyra dahil) saç asla görünmez: alın, şakaklar ve boyun tamamen kapalı, bone ile bağlanmış, düzgün modern sarım. Gençler şık ve havalı, üniversiteli tarzda giyinir. Tüm başörtülü istemlerine `hijab fully covering all hair, no hair visible` eklenir.
+
 **Genel kural:** Kimse manken gibi görünmesin. Doğal, gerçekçi, sevimli yüzler.
 
 | Kod | Karakter | Tarif (Kling için) |
 |---|---|---|
-| **MEYRA** | 20, sosyoloji öğrencisi. Sempatik, doğal güzellikte, canlı ve kendinden emin görünmeye çalışan biri. Başı açık. Yüzü her çağda aynı. | `MEYRA: pretty, likable 20-year-old Turkish young woman, fair light skin, soft round face with full cheeks (not a long face), sweet girl-next-door look, big warm brown eyes, natural eyebrows, light natural makeup, wavy dark-brown shoulder-length hair often in a loose low bun, average build, oversized gray hoodie` |
-| **SELMA (2026)** | Annesi, 46. Başörtülü, yorgun ama sıcak. | `SELMA_NOW: 46-year-old ordinary Turkish mother, tired kind face, crow's feet, a few gray hairs visible at the temple under a plain beige headscarf, no makeup, worn knit cardigan` |
+| **MEYRA** | 20, sosyoloji öğrencisi. Sempatik, doğal güzellikte, canlı ve kendinden emin görünmeye çalışan biri. Başı açık. Yüzü her çağda aynı. | `MEYRA: pretty, feminine 20-year-old Turkish young woman, very fair porcelain skin, soft round face with full cheeks (not a long face), delicate feminine features, big warm brown eyes, softly shaped eyebrows, light natural makeup with rosy cheeks and pink lips, long wavy dark-brown hair, small earrings, soft pastel or light gray knit sweater` |
+| **SELMA (2026)** | Annesi, 46. Başörtülü, yorgun ama sıcak. | `SELMA_NOW: 46-year-old ordinary Turkish mother, tired kind face, crow's feet, wearing a plain beige headscarf, no makeup, worn knit cardigan` |
 | **SELMA (2002)** | Annesinin gençliği, 22. Başı açık. | `SELMA_2002: 22-year-old ordinary Turkish woman, same face as SELMA_NOW but young, uncovered long straight black hair in a low ponytail, round glasses, slightly nervous, faded denim jacket, early 2000s style` |
-| **ZEYNEP** | Başörtülü sınıf arkadaşı, 20. Sessiz, onurlu. | `ZEYNEP: ordinary 20-year-old Turkish woman, gentle plain face, freckles, hazel eyes, plain olive-green headscarf, cheap backpack, cream sweater` |
+| **ZEYNEP** | Başörtülü sınıf arkadaşı, 20. Havalı, şık, onurlu bir üniversiteli. | `ZEYNEP: stylish, pretty 20-year-old Turkish university student, warm hazel eyes, light freckles, soft natural makeup, modern hijab style: a sage-green chiffon headscarf wrapped neatly with an under-cap so that NO hair is visible at all (forehead, temples and neck fully covered), trendy modest streetwear: oversized beige trench coat or knit cardigan over a long skirt, white sneakers, tote bag, confident cool campus look` |
 | **YUSUF** | İhraç edilmiş binbaşı, 45. | `YUSUF: 45-year-old Turkish man, short graying hair, mustache, tired dignified eyes, old brown civilian jacket` |
 | **PROF. KAYA** | Hoca, 60. | `PROF_KAYA: 60-year-old Turkish male professor, bald with a trimmed gray beard, rimless glasses, dark suit, smug expression` |
 
