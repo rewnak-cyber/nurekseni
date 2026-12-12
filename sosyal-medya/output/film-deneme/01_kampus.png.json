@@ -1,0 +1,20 @@
+{
+  "istem": "two young Turkish university students in a sunny modern campus cafe in 2026, one woman with long brown hair without headscarf arguing passionately and gesturing, the other young woman wearing a stylish modern hijab listening calmly and hurt, bright daylight, cinematic film still, 35mm film grain, shallow depth of field, dramatic natural lighting, vertical composition, no text, no watermark",
+  "negatif": "text, letters, watermark, logo, deformed hands, extra fingers",
+  "kanal": "horde",
+  "seed": 7,
+  "uretim_boyutu": [
+    576,
+    1024
+  ],
+  "teslim_boyutu": [
+    1080,
+    1920
+  ],
+  "sure_sn": 160.8,
+  "yapay_zeka_uretimi": true,
+  "filigran": false,
+  "denenen_kanallar": {
+    "hf-flux": "kota: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens"
+  }
+}
