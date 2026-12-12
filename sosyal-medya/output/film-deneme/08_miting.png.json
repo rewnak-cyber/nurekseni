@@ -1,0 +1,20 @@
+{
+  "istem": "2002 Turkey, a peaceful protest, a long human chain of women holding hands on a city street, many wearing headscarves and some without headscarves standing together in solidarity, determined faces, early 2000s documentary photo look, cinematic film still, 35mm film grain, shallow depth of field, dramatic natural lighting, vertical composition, no text, no watermark",
+  "negatif": "text, letters, watermark, logo, deformed hands, extra fingers",
+  "kanal": "horde",
+  "seed": 7,
+  "uretim_boyutu": [
+    576,
+    1024
+  ],
+  "teslim_boyutu": [
+    1080,
+    1920
+  ],
+  "sure_sn": 28.7,
+  "yapay_zeka_uretimi": true,
+  "filigran": false,
+  "denenen_kanallar": {
+    "hf-flux": "beklemede"
+  }
+}
