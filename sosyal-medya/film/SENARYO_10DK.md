@@ -37,6 +37,7 @@ Her çekimde aynı tarifi kullan. Kling'de karakter öğesi (Element) olarak kay
 
 **Her istemin sonuna:** `realistic, natural skin texture, cinematic 35mm, film grain`
 **Negatif:** `fashion model, heavy makeup, glamour, airbrushed, plastic skin`
+**Başörtülü karakter olan her çekimde ek olarak:** istem sonuna `headscarf fully covers the forehead hairline, temples, ears and neck, absolutely no hair visible anywhere` eklenir; negatife `visible hair, bangs, hairline showing, hair strands, fringe under the scarf` eklenir. **Her üretilen kare ve video, başörtülülerde saç görünüyor mu diye tek tek kontrol edilir; görünüyorsa kullanılmaz.**
 
 ## Görsel ve müzik dili
 - **2026:** Sıcak ama soluk. El kamerası. Müzik yok, yalnızca ortam sesi.
