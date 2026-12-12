@@ -10,24 +10,24 @@ Toplam: ~10:30 · 14 sahne · ~48 çekim (daha uzun çekimler, daha çok sessizl
   - **Kendi kızı:** Roma'da Ela'nın kendi kızı elinden alınıp çöplüğe bırakılır (sahne 6). Medine'de Ela yine bir kız doğurur; bu sefer kocası kızı sevinçle kucaklar, "diri diri gömülen kız" ayeti okunur (sahne 8).
   - **Prof. Kaya:** Başta Ela'nın nutkuna gülümseyerek destek verir (sahne 4). Sonda Ela ona karşı ayağa kalkar (sahne 13).
   - **"Korkma, yanındayım":** Annenin anlattığı cümle (sahne 3). Ela'nın mitingde söylediği cümle (sahne 11). Annenin sonunda fark etmesi (sahne 12).
-- **Ela sıradan bir kız:** Güzel değil, makyajsız, gözlüklü, dağınık saçlı, kalabalıkta fark edilmeyecek biri.
+- **Ela sempatik ve güzel, ama manken gibi değil:** Doğal, sıcak, içten bir yüz. İzleyicinin hemen sevdiği, "komşu kızı" güzelliği. Abartılı makyaj ve kusursuz reklam yüzü yok.
 
 ---
 ## KARAKTER KİTABI
 Her çekimde aynı tarifi kullan. Kling'de karakter öğesi (Element) olarak kaydedilecek.
-**Genel kural:** Kimse manken gibi görünmesin. Gerçekçi cilt, kusurlar, sıradan yüzler.
+**Genel kural:** Kimse manken gibi görünmesin. Doğal, gerçekçi, sevimli yüzler.
 
 | Kod | Karakter | Tarif (Kling için) |
 |---|---|---|
-| **ELA** | 20, sosyoloji öğrencisi. Sıradan, göze çarpmayan, kendinden emin görünmeye çalışan biri. Başı açık. Yüzü her çağda aynı. | `ELA: ordinary-looking 20-year-old Turkish woman, NOT a model, plain realistic face, slightly round full cheeks, small tired brown eyes, thick unshaped eyebrows, faint acne marks on her cheeks and forehead, no makeup, slightly uneven skin tone, thin wire-frame glasses, frizzy dark-brown hair pulled into a messy low bun with loose strands, average slightly chubby build, oversized faded gray hoodie` |
+| **ELA** | 20, sosyoloji öğrencisi. Sempatik, doğal güzellikte, canlı ve kendinden emin görünmeye çalışan biri. Başı açık. Yüzü her çağda aynı. | `ELA: pretty, likable 20-year-old Turkish woman with a warm, friendly girl-next-door face, natural beauty but not a fashion model, soft round face, expressive warm brown eyes, natural eyebrows, a few light freckles, minimal natural makeup, wavy dark-brown shoulder-length hair often in a loose low bun, average build, oversized gray hoodie` |
 | **SELMA (2026)** | Annesi, 46. Başörtülü, yorgun ama sıcak. | `SELMA_NOW: 46-year-old ordinary Turkish mother, tired kind face, crow's feet, a few gray hairs visible at the temple under a plain beige headscarf, no makeup, worn knit cardigan` |
 | **SELMA (2002)** | Annesinin gençliği, 22. Başı açık. | `SELMA_2002: 22-year-old ordinary Turkish woman, same face as SELMA_NOW but young, uncovered long straight black hair in a low ponytail, round glasses, slightly nervous, faded denim jacket, early 2000s style` |
 | **ZEYNEP** | Başörtülü sınıf arkadaşı, 20. Sessiz, onurlu. | `ZEYNEP: ordinary 20-year-old Turkish woman, gentle plain face, freckles, hazel eyes, plain olive-green headscarf, cheap backpack, cream sweater` |
 | **YUSUF** | İhraç edilmiş binbaşı, 45. | `YUSUF: 45-year-old Turkish man, short graying hair, mustache, tired dignified eyes, old brown civilian jacket` |
 | **PROF. KAYA** | Hoca, 60. | `PROF_KAYA: 60-year-old Turkish male professor, bald with a trimmed gray beard, rimless glasses, dark suit, smug expression` |
 
-**Her istemin sonuna:** `realistic, unglamorous, natural skin texture, cinematic 35mm, film grain`
-**Negatif:** `beautiful model, glamour, makeup, perfect skin, fashion, airbrushed`
+**Her istemin sonuna:** `realistic, natural skin texture, cinematic 35mm, film grain`
+**Negatif:** `fashion model, heavy makeup, glamour, airbrushed, plastic skin`
 
 ## Görsel ve müzik dili
 - **2026:** Sıcak ama soluk. El kamerası. Müzik yok, yalnızca ortam sesi.
