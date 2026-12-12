@@ -10,16 +10,18 @@ Toplam: ~10:30 · 14 sahne · ~48 çekim (daha uzun çekimler, daha çok sessizl
   - **Kendi kızı:** Roma'da Meyra'nın kendi kızı elinden alınıp çöplüğe bırakılır (sahne 6). Medine'de Meyra yine bir kız doğurur; bu sefer kocası kızı sevinçle kucaklar, "diri diri gömülen kız" ayeti okunur (sahne 8).
   - **Prof. Kaya:** Başta Meyra'nın nutkuna gülümseyerek destek verir (sahne 4). Sonda Meyra ona karşı ayağa kalkar (sahne 13).
   - **"Korkma, yanındayım":** Annenin anlattığı cümle (sahne 3). Meyra'nın mitingde söylediği cümle (sahne 11). Annenin sonunda fark etmesi (sahne 12).
-- **Meyra sempatik ve güzel, ama manken gibi değil:** Doğal, sıcak, içten bir yüz. İzleyicinin hemen sevdiği, "komşu kızı" güzelliği. Abartılı makyaj ve kusursuz reklam yüzü yok.
+- **Meyra sempatik ve güzel, ama manken gibi değil:** Beyaz tenli, yuvarlak yüzlü (uzun yüz değil), doğal, sıcak, içten bir yüz. İzleyicinin hemen sevdiği, "komşu kızı" güzelliği. Abartılı makyaj ve kusursuz reklam yüzü yok.
 
 ---
 ## KARAKTER KİTABI
 Her çekimde aynı tarifi kullan. Kling'de karakter öğesi (Element) olarak kaydedilecek.
+**Onaylı Meyra yüzü (12.12.2026):** `sosyal-medya/output/film-deneme/meyra/meyra_krea_1.png`. Tüm çekimlerde bu görsel referans olarak verilir.
+
 **Genel kural:** Kimse manken gibi görünmesin. Doğal, gerçekçi, sevimli yüzler.
 
 | Kod | Karakter | Tarif (Kling için) |
 |---|---|---|
-| **MEYRA** | 20, sosyoloji öğrencisi. Sempatik, doğal güzellikte, canlı ve kendinden emin görünmeye çalışan biri. Başı açık. Yüzü her çağda aynı. | `MEYRA: pretty, likable 20-year-old Turkish woman with a warm, friendly girl-next-door face, natural beauty but not a fashion model, soft round face, expressive warm brown eyes, natural eyebrows, a few light freckles, minimal natural makeup, wavy dark-brown shoulder-length hair often in a loose low bun, average build, oversized gray hoodie` |
+| **MEYRA** | 20, sosyoloji öğrencisi. Sempatik, doğal güzellikte, canlı ve kendinden emin görünmeye çalışan biri. Başı açık. Yüzü her çağda aynı. | `MEYRA: pretty, likable 20-year-old Turkish young woman, fair light skin, soft round face with full cheeks (not a long face), sweet girl-next-door look, big warm brown eyes, natural eyebrows, light natural makeup, wavy dark-brown shoulder-length hair often in a loose low bun, average build, oversized gray hoodie` |
 | **SELMA (2026)** | Annesi, 46. Başörtülü, yorgun ama sıcak. | `SELMA_NOW: 46-year-old ordinary Turkish mother, tired kind face, crow's feet, a few gray hairs visible at the temple under a plain beige headscarf, no makeup, worn knit cardigan` |
 | **SELMA (2002)** | Annesinin gençliği, 22. Başı açık. | `SELMA_2002: 22-year-old ordinary Turkish woman, same face as SELMA_NOW but young, uncovered long straight black hair in a low ponytail, round glasses, slightly nervous, faded denim jacket, early 2000s style` |
 | **ZEYNEP** | Başörtülü sınıf arkadaşı, 20. Sessiz, onurlu. | `ZEYNEP: ordinary 20-year-old Turkish woman, gentle plain face, freckles, hazel eyes, plain olive-green headscarf, cheap backpack, cream sweater` |

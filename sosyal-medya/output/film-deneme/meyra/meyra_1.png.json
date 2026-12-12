@@ -1,0 +1,20 @@
+{
+  "istem": "portrait photo of a pretty 20-year-old Turkish young woman, fair light skin, soft round face with full cheeks, not a long face, warm friendly smile, sweet likable girl-next-door look, big warm brown eyes, natural eyebrows, light natural makeup, wavy dark-brown shoulder-length hair, oversized gray hoodie, university campus background, soft daylight, realistic photo, natural skin texture, 35mm film",
+  "negatif": "text, watermark, logo, blurry, deformed hands",
+  "kanal": "horde",
+  "seed": 1734710578,
+  "uretim_boyutu": [
+    704,
+    832
+  ],
+  "teslim_boyutu": [
+    1080,
+    1350
+  ],
+  "sure_sn": 21.7,
+  "yapay_zeka_uretimi": true,
+  "filigran": false,
+  "denenen_kanallar": {
+    "hf-flux": "beklemede"
+  }
+}
